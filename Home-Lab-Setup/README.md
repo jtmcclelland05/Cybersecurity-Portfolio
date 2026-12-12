@@ -8,7 +8,7 @@ I built this home lab using Oracle VirtualBox to practice security monitoring, l
 
 | Machine | Operating System | IP Address | Purpose |
 | --- | --- | --- | --- |
-| DC01 | Windows Server 2022 | 192.168.56.20 | Active Directory and DNS |
+| DC01 | Windows Server 2025 | 192.168.56.20 | Active Directory and DNS |
 | WIN11-ENDPOINT | Windows 11 Pro | 192.168.56.101 | Endpoint monitoring and security testing |
 | Wazuh Server | Ubuntu Server | 192.168.56.10 | SIEM and security monitoring |
 
