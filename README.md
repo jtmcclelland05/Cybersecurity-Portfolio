@@ -24,7 +24,7 @@ This portfolio showcases my hands-on cybersecurity projects and experience worki
 - Wireshark
 - Suricata
 - Microsoft Defender
-- Windows Server 2022
+- Windows Server 2025
 - Windows 11
 - Ubuntu Server
 - Oracle VirtualBox
