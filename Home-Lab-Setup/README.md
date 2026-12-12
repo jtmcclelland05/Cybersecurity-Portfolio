@@ -2,7 +2,7 @@
 
 ## Overview
 
-I built this home lab using Oracle VirtualBox to practice security monitoring, log analysis, endpoint security, and network intrusion detection in an isolated environment.
+I built this home lab using VirtualBox to gain hands-on experience with SOC operations. I configured an Active Directory domain, connected a Windows 11 endpoint, and deployed Wazuh to monitor and investigate security events
 
 ## Virtual Machines
 
